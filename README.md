@@ -4,7 +4,7 @@
 
 [![joelkinghorn.com desktop](media/joelkinghorn-desktop.png)](https://joelkinghorn.com)
 
-I'm Alexander Kinghorn (KHONTROL). I work as a DJ and as the lighting and visuals operator at the Mr Jones nightclub in Miami, and I build my own show tools around that job. I build them with small teams of Grok Bot agents that drive Claude Code. The teams work on their own branches and open pull requests, and I decide what gets merged.
+I'm Alexander Kinghorn (KHONTROL). I run lighting, audio and video at the Mr Jones nightclub in Miami and at DAER at Seminole Hard Rock Hollywood, and I build my own show tools around that job. I build them with small teams of Grok Bot agents that drive Claude Code. The teams work on their own branches and open pull requests, and I decide what gets merged.
 
 Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://github.com/KHREATIVE-SOLUTIONS) GitHub org, so this repo is the showcase: what each tool does, what it's built with, how far along it is, and screenshots of each one running. None of the apps here has been run in front of a live crowd yet, and I say so under each project.
 
