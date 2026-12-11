@@ -2,7 +2,7 @@
 
 I'm Alexander Kinghorn (KHONTROL). I work as a DJ and as the lighting and visuals operator at the Mr Jones nightclub in Miami, and I build my own show tools around that job. I build them with small teams of Grok Bot agents that drive Claude Code. The teams work on their own branches and open pull requests, and I decide what gets merged.
 
-Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://github.com/KHREATIVE-SOLUTIONS) GitHub org, so this repo is the public face: what each tool does, what it's built with, how far along it is, and screenshots of each one running. Nothing here has been run in front of a live crowd yet. I say so under each project.
+Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://github.com/KHREATIVE-SOLUTIONS) GitHub org, so this repo is the showcase: what each tool does, what it's built with, how far along it is, and screenshots of each one running. None of the apps here has been run in front of a live crowd yet, and I say so under each project.
 
 - X: [@khontrolmusic](https://x.com/khontrolmusic)
 - Links: [linktr.ee/khontrol](https://linktr.ee/khontrol)
@@ -13,7 +13,8 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 | [Intelligent Lighting System](#intelligent-lighting-system) | Audio-reactive lighting engine with a 3D previs | Working on a bench with a 3D preview; not yet used live |
 | [GMA2 Show Programmer](#gma2-show-programmer) | Lua plugins and an MCP link for grandMA2 | Built and run live on onPC; pads not yet pressed |
 | [Cuefloor](#cuefloor) | Venue ops web app, starting with Rider Reader | In build, test data only |
-| [Khreatives VJ](#khreatives-vj) | AI-driven VJ engine for an LED wall, Resolume style | Early build; 25 backlog items built on branches |
+| [Khreatives VJ](#khreatives-vj) | AI-driven VJ engine for an LED wall, Resolume style | In progress (early build); 25 backlog items built on branches |
+| [VJ / LED wall visuals](#vj--led-wall-visuals) | Visuals produced for the LED wall at the Mr Jones nightclub in Miami | Content for the wall, made separately from the VJ app |
 
 ---
 
@@ -43,7 +44,7 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 
 **Status.** The app runs end to end on a bench: music in, valid Art-Net out at a steady 40 fps, and the 3D previs. It has not been run on real fixtures or at the club yet. The project's November assessment lists the gaps to close before a first live demo, and the roadmap is being worked through gate by gate.
 
-**Source and demo.** [github.com/KHREATIVE-SOLUTIONS/Intelligent-Lighting-System](https://github.com/KHREATIVE-SOLUTIONS/Intelligent-Lighting-System). A live demo is available on request.
+**Source and demo.** The source is private. The screenshots and clips are in this repo: [previs on the drop](media/ils-visualizer-drop.png), [previs on the build-up](media/ils-visualizer-buildup.png) and the [20 s audio-reactive previs clip (MP4)](media/ils-audio-reactive-previs.mp4). A live demo is available on request.
 
 ---
 
@@ -81,7 +82,7 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 
 <img src="media/cuefloor-phone-home.png" alt="Cuefloor home on a phone" width="260">
 
-*Captured from a local build with made-up data ("Sample Venue A (test data)", a made-up artist and rider), the local test sign-in and the pretend AI described below. Nothing is deployed from this build.*
+*Demo data only: captured from a local build with made-up data ("Sample Venue A (test data)", a made-up artist and rider), the local test sign-in and a pretend AI that replays saved readings. The AI readings and the riders shown are sample/demo data, not real ones. Nothing is deployed from this build.*
 
 **Tech stack.** Next.js 16, React 19 and TypeScript, WorkOS AuthKit for sign-in (invite-only, no passwords), PostgreSQL (PGlite for local work), Docker Compose, and Vitest with over 300 test files.
 
@@ -92,7 +93,7 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 - Checklist ticks are queued on the phone when there's no signal and sent when it's back. That part is built and tested in code, but I haven't tried it on a real phone in a dead spot yet.
 - The people and roles pages have bulk invite with a preview, copying people from another venue, and CSV downloads.
 
-**Status.** In build, on a branch stack from my agent teams, with the screens marked "In build" in the app. Rider Reader runs end to end against a **pretend AI** that replays saved readings of nine made-up sample riders. The real AI client is not built yet, no real rider has gone through it, and my own reading test used made-up riders only, so it says nothing about accuracy on real ones. I haven't used it at the club yet.
+**Status.** In build, on a branch stack from my agent teams, with the screens marked "In build" in the app. Rider Reader runs end to end against a **pretend AI** that replays saved readings of nine made-up sample riders, so **the AI and the riders in every Cuefloor screenshot and clip here are sample/demo data**. The real AI client is not built yet, no real rider has gone through it, and my own reading test used made-up riders only, so it says nothing about accuracy on real ones. I haven't used it at the club yet.
 
 **Source and demo.** The source is private. A demo is available on request.
 
@@ -109,11 +110,39 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 - Built so far, as 25 stacked backlog items on branches: show file load and save, beat clock with quantise, an FFmpeg decoder, a layer compositor, clip playback, an output window, clip triggers, transitions, a minimal operator UI, colour extraction, an energy-agreement rule between audio and lighting, a DMX colour sampler and a shout-out inbox with a cut-out sidecar.
 - The spec lays out the full 45-item plan.
 
-**Status.** Early. The `main` branch is only the spec and the Rust workspace scaffold. The 25 backlog items are on unmerged branches (the newest is open as a pull request, with its checks and tests passing at the time of writing). I haven't run it with a real clip library or on the LED wall.
+**Status.** In progress, and still early. The `main` branch is only the spec and the Rust workspace scaffold. The 25 backlog items are on unmerged branches (the newest is open as a pull request, with its checks and tests passing at the time of writing). I haven't run it with a real clip library or on the LED wall.
 
-**Visuals.** None. It's a native GPU app and the capture environment has no GPU and no display. The repo also deliberately holds no clip media, so I'd rather show nothing than fake a frame.
+**Visuals.** No screenshots of the app itself. It's a native GPU app and the capture environment has no GPU and no display, so I'd rather show nothing than fake a frame. The [VJ / LED wall visuals](#vj--led-wall-visuals) below are content produced for the Mr Jones LED wall, not output from this app.
 
 **Source and demo.** The source is private. A demo is available on request.
+
+---
+
+## VJ / LED wall visuals
+
+I run lights and visuals at the Mr Jones nightclub in Miami. These are visuals produced for its LED wall: 1920x1080 loops, strobes and cityscapes made with AI video models and finished for the wall (scaled to 1080p, looped, and kept on true black so overlays can be layered). The AI VJ app above (Khreatives VJ, a Resolume Arena-style video app for these live LED wall shows) is still in progress. **These visuals were not made by that app.**
+
+![Brickell, Miami at night, film-grain skyline loop](media/vj/vj-miami-brickell-filmgrain-skyline.jpg)
+
+*Miami Brickell night skyline, film-grain loop (Nov 20, 2026). One of the two clips from the first batch that I said I liked.*
+
+![Causeway into the Miami skyline, amber and red traffic trails](media/vj/vj-miami-causeway-aerial.jpg)
+
+*Causeway over the bay into the Miami skyline, amber and red traffic trails (Dec 4, 2026). [Watch the loop (MP4)](media/vj/vj-miami-causeway-aerial-loop.mp4)*
+
+![Violet lightning over the Miami waterfront skyline](media/vj/vj-miami-violet-lightning-skyline.jpg)
+
+*Violet lightning storm over the waterfront skyline (Dec 1, 2026).*
+
+![Copper and bronze art-deco sunburst on black](media/vj/vj-copper-artdeco-sunburst.jpg)
+
+*Copper and bronze art-deco sunburst on black (Dec 8, 2026). [Watch the loop (MP4)](media/vj/vj-copper-artdeco-sunburst-loop.mp4)*
+
+[Watch the monochrome geometric strobe (MP4, 10 s)](media/vj/vj-mono-geo-strobe.mp4)
+
+*Monochrome geometric strobe on black (Nov 20, 2026), the other clip from the first batch that I said I liked.*
+
+*Stills are frames from the finished 1080p clips. The MP4s are the finished clips, re-encoded smaller for this repo.*
 
 ---
 
@@ -123,4 +152,4 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 - **Branches and pull requests only.** Nothing merges or deploys unless I say so. Each pull request records what was run, and what wasn't.
 - **Test data only until it's earned.** Made-up riders, made-up venues, synthetic test audio and no paid services in the build loop.
 
-*The media in this repo was captured on 2026-12-05. See [media/HOW-CAPTURED.md](media/HOW-CAPTURED.md).*
+*The app media in this repo was captured on 2026-12-05. See [media/HOW-CAPTURED.md](media/HOW-CAPTURED.md). The LED wall visuals in [media/vj/](media/vj/) were produced for Mr Jones between Nov 20 and Dec 8, 2026.*
