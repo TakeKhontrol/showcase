@@ -120,29 +120,45 @@ Most of the code lives in private repos in the [KHREATIVE-SOLUTIONS](https://git
 
 ## VJ / LED wall visuals
 
-I run lights and visuals at the Mr Jones nightclub in Miami. These are visuals produced for its LED wall: 1920x1080 loops, strobes and cityscapes made with AI video models and finished for the wall (scaled to 1080p, looped, and kept on true black so overlays can be layered). The AI VJ app above (Khreatives VJ, a Resolume Arena-style video app for these live LED wall shows) is still in progress. **These visuals were not made by that app.**
+I run lights and visuals at the Mr Jones nightclub in Miami. These are strobe and water visuals produced for its LED wall: 1920x1080 strobes, flash clips and water loops made with AI video models and finished for the wall (scaled to 1080p, looped, and kept on true black so overlays can be layered). The AI VJ app above (Khreatives VJ, a Resolume Arena-style video app for these live LED wall shows) is still in progress. **These visuals were not made by that app.**
 
-![Brickell, Miami at night, film-grain skyline loop](media/vj/vj-miami-brickell-filmgrain-skyline.jpg)
+**Strobes**
 
-*Miami Brickell night skyline, film-grain loop (Nov 20, 2026). One of the two clips from the first batch that I said I liked.*
+![Monochrome geometric strobe, white light streaks radiating from the centre](media/vj/vj-mono-geo-strobe.jpg)
 
-![Causeway into the Miami skyline, amber and red traffic trails](media/vj/vj-miami-causeway-aerial.jpg)
+*Monochrome geometric strobe on black (Nov 20, 2026), one of the two clips from the first batch that I said I liked. [Watch the strobe (MP4, 10 s)](media/vj/vj-mono-geo-strobe.mp4)*
 
-*Causeway over the bay into the Miami skyline, amber and red traffic trails (Dec 4, 2026). [Watch the loop (MP4)](media/vj/vj-miami-causeway-aerial-loop.mp4)*
+![Ultraviolet bar strobe, hot magenta and blue-violet diagonal bars on black](media/vj/vj-uv-bar-strobe.jpg)
 
-![Violet lightning over the Miami waterfront skyline](media/vj/vj-miami-violet-lightning-skyline.jpg)
+*Ultraviolet bar strobe: hot magenta and blue-violet diagonal bars chasing across black (Nov 21, 2026). [Watch the strobe (MP4)](media/vj/vj-uv-bar-strobe.mp4)*
 
-*Violet lightning storm over the waterfront skyline (Dec 1, 2026).*
+![Crimson and white flash strobe, red and white panels on black](media/vj/vj-crimson-white-flash-strobe.jpg)
 
-![Copper and bronze art-deco sunburst on black](media/vj/vj-copper-artdeco-sunburst.jpg)
+*Crimson and white flash strobe: red and white panels flashing on black (Nov 24, 2026). [Watch the strobe (MP4)](media/vj/vj-crimson-white-flash-strobe.mp4)*
 
-*Copper and bronze art-deco sunburst on black (Dec 8, 2026). [Watch the loop (MP4)](media/vj/vj-copper-artdeco-sunburst-loop.mp4)*
+![Ivory louver flash strobe, ivory slats and chevrons on black](media/vj/vj-ivory-louver-flash-strobe.jpg)
 
-[Watch the monochrome geometric strobe (MP4, 10 s)](media/vj/vj-mono-geo-strobe.mp4)
+*Ivory louver flash strobe: bone-ivory slats and chevrons cutting across black (Nov 27, 2026). [Watch the strobe (MP4)](media/vj/vj-ivory-louver-flash-strobe.mp4)*
 
-*Monochrome geometric strobe on black (Nov 20, 2026), the other clip from the first batch that I said I liked.*
+![Tungsten blinder flash strobe, a wall of warm white blinder lamps](media/vj/vj-tungsten-blinder-flash-strobe.jpg)
 
-*Stills are frames from the finished 1080p clips. The MP4s are the finished clips, re-encoded smaller for this repo.*
+*Tungsten blinder flash strobe: a wall of warm tungsten blinder lamps flashing (Nov 28, 2026). [Watch the strobe (MP4)](media/vj/vj-tungsten-blinder-flash-strobe.mp4)*
+
+![Turquoise hex-cell strobe, electric turquoise honeycomb panels](media/vj/vj-turquoise-hexcell-strobe.jpg)
+
+*Turquoise hex-cell gated strobe: electric turquoise honeycomb panels hitting to pure black (Dec 5, 2026). [Watch the strobe (MP4)](media/vj/vj-turquoise-hexcell-strobe.mp4)*
+
+**Water**
+
+![Teal liquid water waves and bubbles on black](media/vj/vj-liquid-water-loop.jpg)
+
+*Teal liquid water waves with bubbles on black (Nov 20, 2026). [Watch the loop (MP4)](media/vj/vj-liquid-water-loop.mp4)*
+
+![Miami Beach aerial at sunset, ocean waves rolling onto the shore](media/vj/vj-miami-beach-ocean-waves-aerial.jpg)
+
+*Miami Beach aerial at sunset, film-grain look, with ocean waves rolling onto the shore (Nov 24, 2026). [Watch the loop (MP4)](media/vj/vj-miami-beach-ocean-waves-aerial.mp4)*
+
+*Stills are frames from the finished 1080p clips; the strobe stills are bright frames, since the packaged stills often land on a dark moment. The MP4s are the finished clips; the monochrome strobe is re-encoded smaller for this repo.*
 
 ---
 
